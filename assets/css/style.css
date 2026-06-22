@@ -1,0 +1,103 @@
+:root {
+    --bg-principal: #f8fafc;
+    --texto-oscuro: #1e293b;
+    --texto-mutado: #64748b;
+    --azul-premium: #1e40af;
+    --azul-hover: #1d4ed8;
+    --borde-suave: #e2e8f0;
+    --fondo-tarjeta: #ffffff;
+    --consola-bg: #0f172a;
+    --consola-texto: #38bdf8;
+}
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-principal);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+    padding: 40px 20px !important; /* Sobrescribimos el estilo en línea */
+}
+
+h1 {
+    font-size: 2.7rem;
+    color: var(--azul-premium);
+    margin-bottom: 8px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+p {
+    color: var(--texto-mutado);
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--borde-suave);
+    margin: 35px 0;
+}
+div[style*="display: flex"] {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px !important;
+    margin-bottom: 35px !important;
+}
+
+button {
+    background-color: var(--fondo-tarjeta);
+    color: var(--azul-premium);
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 14px 20px;
+    border: 1px solid var(--borde-suave);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+button:hover {
+    background-color: var(--azul-premium);
+    color: white;
+    border-color: var(--azul-premium);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(30, 64, 175, 0.15);
+}
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+div[style*="background-color: #eff6ff"] {
+    background-color: var(--fondo-tarjeta) !important;
+    border: 1px solid var(--borde-suave) !important;
+    border-left: 4px solid var(--azul-premium) !important;
+    padding: 24px !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+div[style*="background-color: #eff6ff"] h4 {
+    margin: 0 0 8px 0;
+    font-size: 1.15rem;
+    color: var(--azul-premium);
+}
+
+div[style*="background-color: #eff6ff"] p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--texto-oscuro);
+}
+
+code {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
